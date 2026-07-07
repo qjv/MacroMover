@@ -1,0 +1,26 @@
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <Use_Dalamud_ImGui>true</Use_Dalamud_ImGui>
+
+    <Author>tulio</Author>
+    <Name>MacroMover</Name>
+    <InternalName>MacroMover</InternalName>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <DalamudApiLevel>15</DalamudApiLevel>
+    <Punchline>Keeps hotbar macro references in sync after macro slot moves.</Punchline>
+    <Description>Adds buttons to the macro window to register macro state and update hotbar macro references after macro slots move.</Description>
+    <RepoUrl>https://github.com/qjv/MacroMover</RepoUrl>
+    <Tags>macro;hotbar;utility</Tags>
+    <CategoryTags>utility</CategoryTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    
+  </ItemGroup>
+</Project>
